@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>2D Poly Sky Combat</title>
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1642204131240968" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Countdown Animation Container -->
+    <div id="countdown-overlay">
+        <span id="countdown-text">1, 2, 3 Go!</span>
+    </div>
+
+    <!-- Stylish Boss Target Announcement -->
+    <div id="boss-announcement"></div>
+
+    <!-- 2D Canvas Container -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD Overlay -->
+    <div id="ui">
+        <div class="stat">DISTANCE: <span id="distance">0</span>m</div>
+        <div class="stat">SCORE: <span id="score">0</span></div>
+        <div class="stat">HEALTH: <span id="health">100</span>%</div>
+    </div>
+
+    <!-- Touch Virtual Joystick -->
+    <div id="joystick-container">
+        <div id="joystick-base">
+            <div id="joystick-thumb"></div>
+        </div>
+    </div>
+
+    <!-- Touch Fire Button -->
+    <button id="fire-btn">FIRE</button>
+
+    <!-- Game Over Screen -->
+    <div id="game-over">
+        <h2>MISSION FAILED</h2>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <p>High Score: <span id="high-score">0</span></p>
+        <p>High Distance: <span id="high-distance">0</span>m</p>
+
+        <button id="restart-btn">PLAY AGAIN</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
